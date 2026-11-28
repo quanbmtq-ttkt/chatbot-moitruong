@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trợ lý ảo tư vấn thủ tục môi trường – Trung tâm Kỹ thuật TN&amp;MT Tuyên Quang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar tra cứu & điều hướng nhanh -->
+    <aside class="sidebar" id="sidebar" aria-label="Bảng điều hướng nghiệp vụ">
+      <div class="sidebar-brand">
+        <div class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2L3 7v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title">SỞ NÔNG NGHIỆP &amp; MÔI TRƯỜNG</div>
+          <div class="brand-sub">Trung tâm Kỹ thuật TN&amp;MT Tuyên Quang</div>
+        </div>
+        <button class="sidebar-close" id="closeSidebarBtn" type="button" aria-label="Đóng thanh bên">✕</button>
+      </div>
+
+      <div class="sidebar-scroll">
+        <section class="nav-section">
+          <h2 class="nav-heading">Nhóm câu hỏi trọng tâm</h2>
+          <div class="topic-list" id="topicList">
+            <button class="topic-btn" data-prompt="Hướng dẫn phân loại dự án đầu tư để xác định khi nào phải lập ĐTM, Giấy phép môi trường hay Đăng ký môi trường theo quy định mới 2026?" type="button">
+              <span class="topic-dot"></span>
+              <span>Phân loại dự án ĐTM / GPMT</span>
+            </button>
+            <button class="topic-btn" data-prompt="Trang trại chăn nuôi quy mô công nghiệp (tính theo Đơn vị vật nuôi ĐVN) áp dụng thủ tục ĐTM, GPMT hay Đăng ký môi trường như thế nào?" type="button">
+              <span class="topic-dot"></span>
+              <span>Trang trại chăn nuôi (ĐVN)</span>
+            </button>
+            <button class="topic-btn" data-prompt="Thành phần hồ sơ, trình tự và thời hạn cấp Giấy phép môi trường hiện hành gồm những gì?" type="button">
+              <span class="topic-dot"></span>
+              <span>Thành phần hồ sơ GPMT</span>
+            </button>
+            <button class="topic-btn" data-prompt="Quy định về hạ tầng bảo vệ môi trường đối với Cụm công nghiệp và dự án đầu tư trong Cụm công nghiệp là gì?" type="button">
+              <span class="topic-dot"></span>
+              <span>Hạ tầng Cụm công nghiệp</span>
+            </button>
+            <button class="topic-btn" data-prompt="Thủ tục Đăng ký môi trường thực hiện ở đâu (UBND cấp tỉnh hay cấp xã), thành phần hồ sơ và trường hợp nào được miễn?" type="button">
+              <span class="topic-dot"></span>
+              <span>Thủ tục Đăng ký môi trường</span>
+            </button>
+            <button class="topic-btn topic-btn-warn" data-prompt="Xin báo giá chi phí lập hồ sơ ĐTM hoặc Giấy phép môi trường trọn gói tại Tuyên Quang." type="button">
+              <span class="topic-dot"></span>
+              <span>Hỏi báo giá (ngoài phạm vi)</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="nav-section">
+          <h2 class="nav-heading">Kho văn bản chuẩn hóa (data/)</h2>
+          <div class="doc-list" id="docList">
+            <button class="doc-item" data-doc="Luat_BVMT_72_2020_hop_nhat.txt" type="button">
+              <span class="doc-badge">LUẬT</span>
+              <span class="doc-name">Luat_BVMT_72_2020_hop_nhat.txt</span>
+            </button>
+            <button class="doc-item" data-doc="ND_08_2022_sua_doi_2026.txt" type="button">
+              <span class="doc-badge">NĐ</span>
+              <span class="doc-name">ND_08_2022_sua_doi_2026.txt</span>
+            </button>
+            <button class="doc-item" data-doc="TT_02_2022_sua_doi_2026.txt" type="button">
+              <span class="doc-badge">TT</span>
+              <span class="doc-name">TT_02_2022_sua_doi_2026.txt</span>
+            </button>
+            <button class="doc-item" data-doc="NQ_66_19_2026_TTHC.txt" type="button">
+              <span class="doc-badge">NQ</span>
+              <span class="doc-name">NQ_66_19_2026_TTHC.txt</span>
+            </button>
+            <button class="doc-item" data-doc="Kho_bieu_mau_chuan.txt" type="button">
+              <span class="doc-badge">MẪU</span>
+              <span class="doc-name">Kho_bieu_mau_chuan.txt</span>
+            </button>
+            <button class="doc-item" data-doc="system_prompt.txt" type="button">
+              <span class="doc-badge doc-badge-prompt">SI</span>
+              <span class="doc-name">system_prompt.txt (5 KHÔNG)</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="nav-section">
+          <h2 class="nav-heading">Nguyên tắc 5 KHÔNG</h2>
+          <ul class="rules-mini">
+            <li>Không bịa đặt, suy diễn Điều/Khoản</li>
+            <li>Không thay thế văn bản chính thức</li>
+            <li>Không báo giá, nhận hợp đồng qua chat</li>
+            <li>Không tư vấn ngoài kho dữ liệu chuẩn</li>
+            <li>Không bỏ sót căn cứ pháp lý 2026</li>
+          </ul>
+        </section>
+      </div>
+    </aside>
+
+    <!-- Khung chat chính phong cách Zalo OA -->
+    <main class="chat-panel">
+      <header class="oa-header">
+        <div class="oa-header-left">
+          <button class="mobile-menu-btn" id="openSidebarBtn" type="button" aria-label="Mở menu tra cứu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <line x1="3" y1="12" x2="21" y2="12"/>
+              <line x1="3" y1="18" x2="21" y2="18"/>
+            </svg>
+          </button>
+          <div class="oa-avatar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+            <span class="online-dot" title="Đang hoạt động"></span>
+          </div>
+          <div class="oa-title-wrap">
+            <div class="oa-title-row">
+              <h1 class="oa-title">Trợ lý ảo tư vấn thủ tục môi trường – Trung tâm Kỹ thuật TN&amp;MT Tuyên Quang</h1>
+              <span class="oa-verified" title="Kênh thông tin xác thực">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2l2.39 1.72 2.91-.36 1.07 2.74 2.74 1.07-.36 2.91L22 12l-1.72 2.39.36 2.91-2.74 1.07-1.07 2.74-2.91-.36L12 22l-2.39-1.72-2.91.36-1.07-2.74-2.74-1.07.36-2.91L2 12l1.72-2.39-.36-2.91 2.74-1.07 1.07-2.74 2.91.36L12 2zm-1.2 13.4l5.2-5.2-1.4-1.4-3.8 3.8-1.8-1.8-1.4 1.4 3.2 3.2z"/>
+                </svg>
+              </span>
+            </div>
+            <p class="oa-subtitle">Sở Nông nghiệp và Môi trường tỉnh Tuyên Quang • Cập nhật Luật 146/2025, NĐ 48/2026, TT 09/2026 &amp; NQ 66.19/2026</p>
+          </div>
+        </div>
+        <div class="oa-header-actions">
+          <button class="oa-action-btn" id="openFormsModalBtn" type="button" title="Xem toàn bộ biểu mẫu chuẩn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="12" y1="18" x2="12" y2="12"/>
+              <polyline points="9 15 12 18 15 15"/>
+            </svg>
+            <span>Kho biểu mẫu</span>
+          </button>
+          <button class="oa-action-btn" id="resetChatBtn" type="button" title="Làm mới hội thoại">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="23 4 23 10 17 10"/>
+              <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+            </svg>
+            <span>Mới</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Danh sách tin nhắn -->
+      <section class="chat-messages" id="chatMessages" aria-live="polite"></section>
+
+      <!-- Gợi ý nhanh kiểu Zalo OA -->
+      <div class="quick-chips-bar" id="quickChipsBar">
+        <button class="chip-btn" data-prompt="Phân loại dự án lập ĐTM hay Giấy phép môi trường theo quy định năm 2026?" type="button">Phân loại ĐTM / GPMT</button>
+        <button class="chip-btn" data-prompt="Trang trại nuôi 2.500 con lợn thịt xả 90 m3/ngày cần làm thủ tục môi trường gì?" type="button">Trang trại 2.500 lợn thịt</button>
+        <button class="chip-btn" data-prompt="Thành phần hồ sơ xin cấp Giấy phép môi trường gồm những tài liệu gì?" type="button">Hồ sơ GPMT</button>
+        <button class="chip-btn" data-prompt="Hạ tầng Cụm công nghiệp cần những công trình bảo vệ môi trường nào?" type="button">Hạ tầng Cụm công nghiệp</button>
+        <button class="chip-btn" data-prompt="Hướng dẫn thủ tục Đăng ký môi trường và phân cấp UBND tỉnh/xã?" type="button">Đăng ký môi trường</button>
+        <button class="chip-btn chip-btn-outline" data-prompt="Báo giá dịch vụ lập báo cáo ĐTM và quan trắc môi trường là bao nhiêu?" type="button">Hỏi báo giá</button>
+      </div>
+
+      <!-- Khung nhập liệu + Ghi chú pháp lý bắt buộc phía dưới -->
+      <footer class="chat-composer-wrap">
+        <form class="chat-composer" id="chatForm">
+          <textarea
+            id="userInput"
+            rows="1"
+            placeholder="Nhập câu hỏi về ĐTM, Giấy phép môi trường, Trang trại chăn nuôi, Cụm công nghiệp, Đăng ký môi trường..."
+            aria-label="Nhập câu hỏi tư vấn thủ tục môi trường"
+          ></textarea>
+          <button class="send-btn" id="sendBtn" type="submit" aria-label="Gửi câu hỏi">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+            </svg>
+            <span>Gửi</span>
+          </button>
+        </form>
+        <p class="legal-disclaimer">
+          Thông tin chỉ mang tính hướng dẫn tham khảo, không thay thế văn bản trả lời chính thức của cơ quan có thẩm quyền
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Modal xem văn bản chuẩn hóa hoặc Kho biểu mẫu -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 id="modalTitle">Tra cứu tài liệu</h3>
+        <button class="modal-close" id="closeModalBtn" type="button" aria-label="Đóng hộp thoại">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="js/knowledge-base.js"></script>
+  <script src="js/chatbot-engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

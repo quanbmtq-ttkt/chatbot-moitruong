@@ -1,0 +1,64 @@
+﻿<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="utf-8">
+<style>
+  @page { size: A4; margin: 2cm 2cm 2cm 2.5cm; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 13pt; line-height: 1.5; color: #111; }
+  .quoc-hieu { width: 100%; border-collapse: collapse; margin-bottom: 14pt; }
+  .quoc-hieu td { vertical-align: top; text-align: center; padding: 2pt; }
+  .ten-doc { text-align: center; font-weight: bold; font-size: 14pt; margin: 14pt 0 6pt; text-transform: uppercase; }
+  .kinh-gui { text-align: center; font-style: italic; margin-bottom: 14pt; }
+  .sample-tag { font-size: 10.5pt; color: #334155; font-style: italic; text-align: right; margin-bottom: 6pt; }
+  .sign-table { width: 100%; margin-top: 22pt; border-collapse: collapse; }
+  .sign-table td { width: 50%; vertical-align: top; }
+  ul { margin-top: 4pt; margin-bottom: 8pt; }
+  li { margin-bottom: 4pt; }
+</style>
+</head>
+<body><div class="sample-tag">Mẫu số 22b - Phụ lục II (Khoản 3 Điều 19 & Khoản 1 Điều 18a TT 02/2022 sửa đổi 2026)</div>
+<table class="quoc-hieu">
+  <tr>
+    <td style="width:45%;">
+      <b>TÊN TỔ CHỨC / CHỦ DỰ ÁN</b><br/>
+      Số: ...../.....<br/>
+      <hr style="width:90px; border:0; border-top:1px solid #111; margin:4pt auto;"/>
+    </td>
+    <td style="width:55%;">
+      <b>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</b><br/>
+      <b>Độc lập - Tự do - Hạnh phúc</b><br/>
+      <hr style="width:150px; border:0; border-top:1px solid #111; margin:4pt auto;"/>
+      <i>Tuyên Quang, ngày ..... tháng ..... năm 2026</i>
+    </td>
+  </tr>
+</table>
+<div class="ten-doc">BÁO CÁO ĐỀ XUẤT CẤP GIẤY PHÉP MÔI TRƯỜNG (DỰ ÁN ĐÃ CÓ QUYẾT ĐỊNH PHÊ DUYỆT ĐTM)</div>
+<div class="kinh-gui">Kính gửi: Cơ quan cấp phép: Chủ tịch UBND tỉnh Tuyên Quang / Bộ Nông nghiệp và Môi trường</div>
+<p><b>CHƯƠNG I. THÔNG TIN CHUNG VỀ DỰ ÁN ĐẦU TƯ:</b> Tên chủ dự án, tên dự án, địa điểm, Quyết định phê duyệt kết quả thẩm định ĐTM số ...... ngày ......; quy mô, công suất, công nghệ, nguyên nhiên vật liệu, lượng điện/nước sử dụng, nguồn tiếp nhận nước thải.</p>
+<p><b>CHƯƠNG II. SỰ PHÙ HỢP VỚI QUY HOẠCH, PHÂN VÙNG MÔI TRƯỜNG VÀ KHẢ NĂNG CHỊU TẢI (nếu có).</b></p>
+<p><b>CHƯƠNG III. KẾT QUẢ HOÀN THÀNH CÁC CÔNG TRÌNH, BIỆN PHÁP BẢO VỆ MÔI TRƯỜNG:</b> (Đã bàn giao, nghiệm thu giữa chủ dự án, nhà thầu và giám sát thi công): hệ thống thu gom, xử lý nước thải; hệ thống xử lý bụi, khí thải; công trình lưu giữ CTR sinh hoạt, CTR công nghiệp thông thường, CTNH (liệt kê từng mã chất thải); thiết bị quan trắc tự động, liên tục (nếu thuộc diện lắp đặt); công trình phòng ngừa, ứng phó sự cố.</p>
+<p><b>CHƯƠNG IV. NỘI DUNG THAY ĐỔI SO VỚI QUYẾT ĐỊNH PHÊ DUYỆT ĐTM (NẾU CÓ):</b> Đánh giá tác động của nội dung thay đổi chưa đến mức phải lập lại ĐTM.</p>
+<p><b>CHƯƠNG V. NỘI DUNG ĐỀ NGHỊ CẤP GIẤY PHÉP MÔI TRƯỜNG (Điều 40 Luật BVMT):</b> Nước thải, khí thải, tiếng ồn, độ rung, quản lý chất thải nguy hại / phế liệu nhập khẩu (nếu có).</p>
+<p><b>CHƯƠNG VI. KẾ HOẠCH VẬN HÀNH THỬ NGHIỆM VÀ CHƯƠNG TRÌNH QUAN TRẮC MÔI TRƯỜNG.</b></p>
+<p><b>CHƯƠNG VII. CAM KẾT CỦA CHỦ DỰ ÁN ĐẦU TƯ.</b></p>
+<table class="sign-table">
+  <tr>
+    <td style="font-size:11pt;">
+      <b>Nơi nhận:</b><br/>
+      - Như trên;<br/>
+      - Lưu: VT, HS.
+    </td>
+    <td style="text-align:center;">
+      <b>ĐẠI DIỆN HỢP PHÁP CỦA CHỦ DỰ ÁN / CƠ SỞ</b><br/>
+      <i>(Ký, ghi rõ họ tên, chức vụ và đóng dấu)</i><br/><br/><br/><br/>
+      ....................................................
+    </td>
+  </tr>
+</table>
+<hr style="margin-top:24pt; border:0; border-top:1px dashed #94a3b8;"/>
+<p style="font-size:9.5pt; color:#475569; text-align:center;">
+  Biểu mẫu tham khảo cung cấp bởi Trợ lý ảo TTHC Môi trường – Trung tâm Kỹ thuật TN&amp;MT tỉnh Tuyên Quang (Cập nhật 2026).
+</p>
+</body>
+</html>

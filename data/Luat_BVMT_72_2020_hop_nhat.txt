@@ -1,0 +1,128 @@
+================================================================================
+VĂN BẢN CHUẨN HÓA: LUẬT BẢO VỆ MÔI TRƯỜNG SỐ 72/2020/QH14 (HỢP NHẤT 2026)
+Nguồn hợp nhất: Luật BVMT số 72/2020/QH14 ngày 17/11/2020; được sửa đổi, bổ sung
+một số điều bởi Luật số 11/2022/QH15, Luật số 16/2023/QH15, Luật số 18/2023/QH15,
+Luật số 47/2024/QH15, Luật số 54/2024/QH15 và Luật số 146/2025/QH15 (có hiệu lực
+từ ngày 01/01/2026).
+Lưu ý áp dụng TTHC từ 18/5/2026 đến 28/02/2027: Thực hiện kết hợp với cơ chế
+cắt giảm, phân quyền tại Phụ lục IX Nghị quyết số 66.19/2026/NQ-CP (theo khoản 4
+Điều 6 Nghị quyết 66.19/2026/NQ-CP).
+================================================================================
+
+CHƯƠNG IV. ĐÁNH GIÁ MÔI TRƯỜNG CHIẾN LƯỢC, ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG
+VÀ GIẤY PHÉP MÔI TRƯỜNG
+
+Mục 1. TIÊU CHÍ PHÂN LOẠI DỰ ÁN ĐẦU TƯ VÀ ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG
+
+Điều 28. Tiêu chí về môi trường để phân loại dự án đầu tư
+1. Tiêu chí về môi trường để phân loại dự án đầu tư bao gồm:
+a) Quy mô, công suất, loại hình sản xuất, kinh doanh, dịch vụ;
+b) Diện tích sử dụng đất, đất có mặt nước, khu vực biển; quy mô khai thác tài nguyên thiên nhiên;
+c) Yếu tố nhạy cảm về môi trường gồm khu dân cư tập trung; nguồn nước được dùng cho mục đích cấp nước sinh hoạt; khu bảo tồn thiên nhiên theo quy định của pháp luật về đa dạng sinh học, thủy sản; các loại rừng theo quy định của pháp luật về lâm nghiệp; di sản văn hóa vật thể, di sản thiên nhiên khác; yêu cầu di dân, tái định cư và yếu tố nhạy cảm khác về môi trường.
+[Cập nhật theo khoản 3 Điều 1 Luật số 146/2025/QH15: Đã loại bỏ yếu tố "đất trồng lúa nước từ 02 vụ trở lên" khỏi danh mục yếu tố nhạy cảm về môi trường tại điểm c khoản 1 Điều 28.]
+2. Căn cứ tiêu chí về môi trường quy định tại khoản 1 Điều này, dự án đầu tư được phân thành nhóm I, II, III, IV:
+- Nhóm I: Dự án có nguy cơ tác động xấu đến môi trường mức độ cao (quy mô/công suất lớn thuộc loại hình có nguy cơ gây ô nhiễm môi trường; xử lý CTNH; nhập khẩu phế liệu; dự án sử dụng đất/mặt nước/biển quy mô lớn hoặc có yếu tố nhạy cảm môi trường đặc biệt; di dân tái định cư quy mô lớn...).
+- Nhóm II: Dự án có nguy cơ tác động xấu đến môi trường (quy mô/công suất trung bình thuộc loại hình có nguy cơ gây ô nhiễm môi trường, hoặc quy mô nhỏ có yếu tố nhạy cảm môi trường; dự án sử dụng đất/mặt nước/biển quy mô trung bình...).
+- Nhóm III: Dự án ít có nguy cơ tác động xấu đến môi trường (không thuộc nhóm I, II nhưng có phát sinh nước thải, bụi, khí thải phải được xử lý hoặc phát sinh CTNH phải quản lý).
+- Nhóm IV: Dự án không có nguy cơ tác động xấu đến môi trường (không thuộc nhóm I, II, III).
+
+Điều 30. Đối tượng phải thực hiện đánh giá tác động môi trường (ĐTM)
+1. Đối tượng phải thực hiện ĐTM theo Luật BVMT 72/2020/QH14 gồm:
+a) Dự án đầu tư nhóm I quy định tại khoản 3 Điều 28;
+b) Dự án đầu tư nhóm II quy định tại các điểm c, d, đ và e khoản 4 Điều 28.
+2. Đối tượng quy định tại khoản 1 Điều này thuộc dự án đầu tư công khẩn cấp theo quy định của pháp luật về đầu tư công không phải thực hiện ĐTM.
+[Lưu ý áp dụng theo Mục VI Phần A Phụ lục IX Nghị quyết 66.19/2026/NQ-CP: Rà soát, thu gọn đối tượng phải thực hiện ĐTM theo 07 nhóm cụ thể tại điểm a–g khoản 1 Mục VI Phần A Phụ lục IX; miễn ĐTM cho dự án đầu tư trong khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp đã được phê duyệt ĐTM hoặc cấp GPMT cho hạ tầng.]
+
+Điều 34. Thành phần hồ sơ, trình tự thẩm định báo cáo ĐTM
+1. Hồ sơ đề nghị thẩm định báo cáo ĐTM gồm:
+a) Văn bản đề nghị thẩm định báo cáo ĐTM;
+b) Báo cáo ĐTM;
+c) Báo cáo nghiên cứu khả thi hoặc tài liệu tương đương với báo cáo nghiên cứu khả thi của dự án đầu tư.
+[Lưu ý theo khoản 4 Mục I Phần B Phụ lục IX Nghị quyết 66.19/2026/NQ-CP & khoản 7 Điều 13a Thông tư 02/2022 sửa đổi 2026: Hồ sơ chỉ gồm Văn bản đề nghị thẩm định + Báo cáo ĐTM, không yêu cầu nộp kèm dự thảo bản vẽ thiết kế cơ sở/thi công các công trình xử lý chất thải.]
+
+Điều 35. Thẩm quyền thẩm định báo cáo ĐTM (được sửa đổi bởi khoản 7 Điều 1 Luật 146/2025/QH15 và phân quyền tại Mục I Phần B Phụ lục IX NQ 66.19/2026/NQ-CP)
+1. Bộ Nông nghiệp và Môi trường tổ chức thẩm định báo cáo ĐTM đối với:
+- Dự án đầu tư nhà máy điện hạt nhân;
+- Dự án do Quốc hội, Thủ tướng Chính phủ quyết định/chấp thuận chủ trương đầu tư có sử dụng đất/đất có mặt nước thuộc rừng đặc dụng, khu bảo vệ nguồn lợi thủy sản, khu bảo tồn thiên nhiên, vùng lõi khu dự trữ sinh quyển/di sản thiên nhiên thế giới, vùng đất ngập nước quan trọng, rừng tự nhiên, rừng phòng hộ;
+- Dự án có cấu phần xây dựng quy mô sử dụng đất/đất có mặt nước từ 300 ha trở lên hoặc khu vực biển từ 60 ha trở lên (trừ dự án đầu tư công, thủy điện không thuộc thẩm quyền Quốc hội/Thủ tướng);
+- Dự án khai thác khoáng sản nhóm I thuộc thẩm quyền cấp phép của Bộ Nông nghiệp và Môi trường.
+2. Bộ Quốc phòng, Bộ Công an tổ chức thẩm định đối với dự án thuộc bí mật nhà nước về quốc phòng, an ninh.
+3. Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức thẩm định báo cáo ĐTM đối với các dự án thuộc đối tượng phải thực hiện ĐTM trên địa bàn không thuộc thẩm quyền của Bộ Nông nghiệp và Môi trường, Bộ Quốc phòng, Bộ Công an.
+
+Mục 2. GIẤY PHÉP MÔI TRƯỜNG (GPMT) VÀ ĐĂNG KÝ MÔI TRƯỜNG (ĐKMT)
+
+Điều 39. Đối tượng phải có giấy phép môi trường (sửa đổi bởi khoản 9 Điều 1 Luật 146/2025/QH15 và cụ thể hóa tại Mục VII Phần A Phụ lục IX NQ 66.19/2026/NQ-CP)
+1. Dự án đầu tư nhóm I, nhóm II và nhóm III có phát sinh nước thải, bụi, khí thải xả ra môi trường phải được xử lý hoặc phát sinh chất thải nguy hại phải được quản lý theo quy định về quản lý chất thải khi đi vào vận hành chính thức.
+[Cụ thể hóa theo Mục VII Phần A Phụ lục IX Nghị quyết 66.19/2026/NQ-CP (hiệu lực từ 18/5/2026):
+- Loại hình tại điểm a (làm giàu/chế biến khoáng sản kim loại/độc hại; luyện kim từ quặng; bột giấy; hóa chất/phân bón/BVTV; nhiệt điện than; xi măng clinker; nhuộm/thuộc da/mủ cao su/tinh bột sắn/bột ngọt/thủy sản/đường mía; khu SXKD dịch vụ tập trung, cụm công nghiệp; dịch vụ xử lý CTR sinh hoạt/CNTT): phải có GPMT khi tổng lưu lượng nước thải công nghiệp >= 100 m³/ngày hoặc khí thải >= 100.000 m³/giờ.
+- Dự án dịch vụ tái chế/xử lý CTNH; nhập khẩu phế liệu làm nguyên liệu sản xuất: bắt buộc có GPMT.
+- Các dự án đầu tư, cơ sở khác (điểm c): phải có GPMT khi tổng lưu lượng nước thải công nghiệp >= 150 m³/ngày hoặc khí thải >= 100.000 m³/giờ.]
+2. Dự án đầu tư, cơ sở quy định tại khoản 1 Điều này đang hoạt động trước ngày Luật có hiệu lực thi hành có tiêu chí về môi trường như đối tượng quy định tại khoản 1 Điều này.
+3. Đối tượng quy định tại khoản 1 Điều này thuộc trường hợp dự án đầu tư công khẩn cấp theo quy định của pháp luật về đầu tư công hoặc không phải cấp GPMT theo luật/nghị quyết của Quốc hội thì được miễn GPMT.
+
+Điều 40. Nội dung giấy phép môi trường
+1. Thông tin chung về dự án đầu tư, cơ sở.
+2. Nội dung cấp phép môi trường gồm: nguồn phát sinh nước thải, lưu lượng xả tối đa, dòng nước thải, các chất ô nhiễm và giá trị giới hạn, vị trí/phương thức xả thải và nguồn tiếp nhận; nguồn phát sinh khí thải, lưu lượng xả tối đa, các chất ô nhiễm và giá trị giới hạn; giá trị giới hạn tiếng ồn, độ rung; công trình, hệ thống thiết bị xử lý chất thải nguy hại, mã và khối lượng CTNH được phép xử lý (nếu thực hiện dịch vụ xử lý CTNH); loại và khối lượng phế liệu được phép nhập khẩu (nếu có).
+3. Yêu cầu về bảo vệ môi trường (công trình BVMT, quan trắc tự động/định kỳ, phòng ngừa ứng phó sự cố, cải tạo phục hồi môi trường, bồi hoàn đa dạng sinh học nếu có).
+4. Thời hạn của giấy phép môi trường (07 năm đối với dự án nhóm I; 10 năm đối với đối tượng khác; 07 năm đối với cơ sở sản xuất/khu SXKD/CCN đang hoạt động có tiêu chí nhóm I/II...).
+
+Điều 41. Thẩm quyền cấp giấy phép môi trường (sửa đổi bởi khoản 11 Điều 1 Luật 146/2025/QH15 và phân quyền tại Mục II Phần B Phụ lục IX NQ 66.19/2026/NQ-CP)
+1. Bộ Nông nghiệp và Môi trường cấp GPMT đối với:
+a) Cơ sở/dự án thực hiện dịch vụ tái chế, xử lý chất thải nguy hại có địa bàn hoạt động từ 02 đơn vị hành chính cấp tỉnh trở lên;
+b) Cơ sở/dự án có hoạt động nhập khẩu phế liệu từ nước ngoài làm nguyên liệu sản xuất.
+2. Bộ Quốc phòng, Bộ Công an cấp GPMT đối với dự án, cơ sở thuộc bí mật nhà nước về quốc phòng, an ninh.
+3. Chủ tịch Ủy ban nhân dân cấp tỉnh cấp GPMT đối với tất cả các đối tượng phải cấp GPMT còn lại trên địa bàn (đã phân quyền thẩm quyền trước đây của Bộ và cấp huyện về Chủ tịch UBND cấp tỉnh theo NQ 66.19/2026/NQ-CP).
+
+Điều 43. Hồ sơ, trình tự, thủ tục cấp giấy phép môi trường
+1. Hồ sơ đề nghị cấp GPMT bao gồm:
+a) Văn bản đề nghị cấp giấy phép môi trường;
+b) Báo cáo đề xuất cấp giấy phép môi trường;
+c) Tài liệu pháp lý và kỹ thuật khác của dự án đầu tư, cơ sở (cụ thể theo Điều 18b Thông tư 02/2022 sửa đổi 2026: bản sao báo cáo nghiên cứu khả thi hoặc tài liệu tương đương nếu chưa có quyết định phê duyệt kết quả thẩm định ĐTM; văn bản pháp lý/kỹ thuật viện dẫn lưu tại cơ sở để xuất trình khi hội đồng thẩm định/đoàn kiểm tra yêu cầu).
+
+Điều 44. Cấp đổi, điều chỉnh, cấp lại, tước quyền sử dụng, thu hồi giấy phép môi trường
+[Cập nhật theo NĐ 48/2026/NĐ-CP và Mục III Phần A Phụ lục IX NQ 66.19/2026/NQ-CP:
+- Đã BÃI BỎ thủ tục Cấp đổi GPMT (cơ sở tự cập nhật thay đổi tên/chủ vào báo cáo công tác BVMT định kỳ hằng năm).
+- Từ 18/5/2026 theo Mục III Phần A Phụ lục IX NQ 66.19/2026/NQ-CP: KHÔNG thực hiện thủ tục hành chính "Cấp lại GPMT"; khi GPMT sắp hết hạn (trước 06 tháng) hoặc có thay đổi tăng quy mô, công suất, tăng >=10% lưu lượng xả thải hoặc thay đổi công nghệ xử lý làm tăng tác động xấu (chưa đến mức lập ĐTM), chủ dự án/cơ sở thực hiện nộp hồ sơ đề nghị cấp GPMT mới hoặc điều chỉnh theo quy định.]
+
+Điều 49. Đăng ký môi trường
+1. Đối tượng phải đăng ký môi trường:
+a) Dự án đầu tư có phát sinh chất thải không thuộc đối tượng phải có giấy phép môi trường;
+b) Cơ sở sản xuất, kinh doanh, dịch vụ hoạt động trước ngày Luật này có hiệu lực thi hành có phát sinh chất thải không thuộc đối tượng phải có giấy phép môi trường.
+2. Đối tượng được miễn (không phải) đăng ký môi trường:
+a) Dự án đầu tư, cơ sở thuộc bí mật nhà nước về quốc phòng, an ninh;
+b) Dự án đầu tư khi đi vào vận hành và cơ sở sản xuất, kinh doanh, dịch vụ không phát sinh chất thải hoặc chỉ phát sinh chất thải với khối lượng nhỏ được xử lý bằng công trình, thiết bị xử lý tại chỗ hoặc được quản lý theo quy định của chính quyền địa phương;
+c) Đối tượng khác theo quy định của Chính phủ (Phụ lục XVI Nghị định 08/2022/NĐ-CP sửa đổi).
+3. Cơ quan tiếp nhận đăng ký môi trường:
+[Cập nhật theo khoản 3 Mục VII Phần A Phụ lục IX NQ 66.19/2026/NQ-CP và Điều 23 Thông tư 02/2022 sửa đổi 2026]:
+- Ủy ban nhân dân cấp tỉnh: Tiếp nhận ĐKMT đối với dự án/cơ sở có phát sinh nước thải xả ra môi trường phải xử lý tổng lưu lượng từ 50 m³/ngày trở lên (dưới ngưỡng cấp GPMT) hoặc bụi, khí thải phải xử lý từ 20.000 m³/giờ trở lên (dưới ngưỡng cấp GPMT).
+- Ủy ban nhân dân cấp xã: Tiếp nhận ĐKMT đối với dự án/cơ sở có lưu lượng nước thải, khí thải dưới ngưỡng nêu trên.
+4. Thời điểm thực hiện đăng ký môi trường:
+- Trước khi triển khai thi công xây dựng (đối với dự án có cấu phần xây dựng) hoặc trước khi xả chất thải ra môi trường (đối với dự án không thuộc diện ĐTM, GPMT);
+- Trong thời hạn 24 tháng kể từ ngày Luật có hiệu lực đối với cơ sở đang hoạt động trước ngày 01/01/2022.
+
+CHƯƠNG V. BẢO VỆ MÔI TRƯỜNG TRONG HOẠT ĐỘNG SẢN XUẤT, KINH DOANH, DỊCH VỤ,
+ĐÔ THỊ VÀ NÔNG THÔN VÀ TRONG MỘT SỐ LĨNH VỰC
+
+Điều 51. Bảo vệ môi trường đối với khu sản xuất, kinh doanh, dịch vụ tập trung
+1. Khu sản xuất, kinh doanh, dịch vụ tập trung phải có hạ tầng bảo vệ môi trường bao gồm:
+a) Hệ thống thu gom, thoát nước mưa; hệ thống thu gom, thoát nước và xử lý nước thải tập trung bảo đảm nước thải sau xử lý đáp ứng yêu cầu về bảo vệ môi trường;
+b) Công trình, thiết bị phòng ngừa, ứng phó sự cố môi trường đối với nước thải theo quy định của pháp luật;
+c) Hệ thống quan trắc nước thải tự động, liên tục đối với hệ thống xử lý nước thải tập trung theo quy định của Luật này;
+d) Diện tích cây xanh bảo đảm tỷ lệ theo quy định của pháp luật về xây dựng.
+2. Ban quản lý khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế có bộ phận chuyên môn về bảo vệ môi trường, có nhân sự phụ trách về bảo vệ môi trường được đào tạo chuyên ngành môi trường hoặc lĩnh vực chuyên môn phù hợp với công việc được đảm nhiệm.
+
+Điều 52. Bảo vệ môi trường đối với cụm công nghiệp (CCN)
+1. Cụm công nghiệp phải có hạ tầng bảo vệ môi trường quy định tại khoản 1 Điều 51 của Luật này.
+2. Cụm công nghiệp đang hoạt động phải hoàn thành công trình hạ tầng bảo vệ môi trường quy định tại các điểm a, b và c khoản 1 Điều 51 của Luật này trong thời hạn 24 tháng kể từ ngày Luật này có hiệu lực thi hành. Trường hợp cơ sở trong cụm công nghiệp đang hoạt động thuộc đối tượng được miễn trừ đấu nối vào hệ thống xử lý nước thải tập trung phải có công trình, thiết bị xử lý nước thải đáp ứng yêu cầu về bảo vệ môi trường, có công trình, thiết bị phòng ngừa, ứng phó sự cố môi trường và hệ thống quan trắc nước thải tự động, liên tục, trừ trường hợp đã được cấp phép xả nước thải vào nguồn nước trước ngày Luật này có hiệu lực thi hành.
+3. Chủ đầu tư xây dựng và kinh doanh hạ tầng cụm công nghiệp có trách nhiệm:
+a) Đầu tư xây dựng, quản lý, vận hành hệ thống hạ tầng bảo vệ môi trường quy định tại khoản 1 Điều này;
+b) Không tiếp nhận thêm dự án đầu tư mới hoặc nâng công suất dự án đầu tư có phát sinh nước thải trong cụm công nghiệp khi chưa có hệ thống thu gom, thoát nước và xử lý nước thải tập trung;
+c) Thu gom, đấu nối nước thải của các cơ sở trong cụm công nghiệp vào hệ thống thu gom, thoát nước và xử lý nước thải tập trung; yêu cầu các cơ sở trong cụm công nghiệp đang xả nước thải sau xử lý vào hệ thống thoát nước mưa phải chấm dứt việc xả nước thải vào hệ thống thoát nước mưa trong thời hạn 24 tháng kể từ ngày Luật này có hiệu lực thi hành;
+...
+k) Bố trí ít nhất 01 nhân sự phụ trách về bảo vệ môi trường được đào tạo chuyên ngành môi trường hoặc lĩnh vực chuyên môn phù hợp với công việc được đảm nhiệm;
+l) Lập báo cáo công tác bảo vệ môi trường hằng năm gửi cơ quan chuyên môn về bảo vệ môi trường cấp tỉnh, UBND cấp huyện/cơ quan quản lý nhà nước có thẩm quyền theo quy định (thực hiện theo Mẫu số 06 Phụ lục VI Thông tư 02/2022, nộp trước ngày 20/01 năm tiếp theo).
+4. Ủy ban nhân dân cấp huyện/tỉnh có trách nhiệm tổ chức thực hiện quy định về hạ tầng bảo vệ môi trường đối với cụm công nghiệp trên địa bàn trong trường hợp chưa có chủ đầu tư xây dựng và kinh doanh hạ tầng cụm công nghiệp.
+
+Điều 60. Bảo vệ môi trường trong sản xuất nông nghiệp (bao gồm chăn nuôi)
+- Chủ cơ sở chăn nuôi quy mô trang trại phải thu gom, xử lý nước thải, chất thải rắn (phân, chất độn chuồng, xác vật nuôi chết...), kiểm soát mùi hôi, bảo đảm khoảng cách an toàn vệ sinh môi trường đến khu dân cư và nguồn nước theo Luật Chăn nuôi, QCVN về nước thải chăn nuôi và quy chuẩn kỹ thuật quốc gia về bảo vệ môi trường.
+- Khuyến khích áp dụng mô hình kinh tế tuần hoàn, xử lý chất thải chăn nuôi làm phân bón hữu cơ, khí sinh học (biogas) đáp ứng yêu cầu kỹ thuật trước khi xả thải hoặc tái sử dụng.

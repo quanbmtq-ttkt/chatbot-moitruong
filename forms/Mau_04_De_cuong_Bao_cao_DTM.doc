@@ -1,0 +1,70 @@
+﻿<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="utf-8">
+<style>
+  @page { size: A4; margin: 2cm 2cm 2cm 2.5cm; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 13pt; line-height: 1.5; color: #111; }
+  .quoc-hieu { width: 100%; border-collapse: collapse; margin-bottom: 14pt; }
+  .quoc-hieu td { vertical-align: top; text-align: center; padding: 2pt; }
+  .ten-doc { text-align: center; font-weight: bold; font-size: 14pt; margin: 14pt 0 6pt; text-transform: uppercase; }
+  .kinh-gui { text-align: center; font-style: italic; margin-bottom: 14pt; }
+  .sample-tag { font-size: 10.5pt; color: #334155; font-style: italic; text-align: right; margin-bottom: 6pt; }
+  .sign-table { width: 100%; margin-top: 22pt; border-collapse: collapse; }
+  .sign-table td { width: 50%; vertical-align: top; }
+  ul { margin-top: 4pt; margin-bottom: 8pt; }
+  li { margin-bottom: 4pt; }
+</style>
+</head>
+<body><div class="sample-tag">Mẫu số 04 - Phụ lục II (TT 02/2022/TT-BTNMT sửa đổi bởi TT 09/2026/TT-BNNMT)</div>
+<table class="quoc-hieu">
+  <tr>
+    <td style="width:45%;">
+      <b>TÊN TỔ CHỨC / CHỦ DỰ ÁN</b><br/>
+      Số: ...../.....<br/>
+      <hr style="width:90px; border:0; border-top:1px solid #111; margin:4pt auto;"/>
+    </td>
+    <td style="width:55%;">
+      <b>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</b><br/>
+      <b>Độc lập - Tự do - Hạnh phúc</b><br/>
+      <hr style="width:150px; border:0; border-top:1px solid #111; margin:4pt auto;"/>
+      <i>Tuyên Quang, ngày ..... tháng ..... năm 2026</i>
+    </td>
+  </tr>
+</table>
+<div class="ten-doc">ĐỀ CƯƠNG BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG CỦA DỰ ÁN ĐẦU TƯ</div>
+<div class="kinh-gui">Kính gửi: Cơ quan thẩm định: Chủ tịch UBND tỉnh Tuyên Quang / Bộ Nông nghiệp và Môi trường</div>
+<p><b>CẤU TRÚC CHUẨN BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG</b></p>
+<p><b>MỞ ĐẦU:</b> Xuất xứ dự án; căn cứ pháp lý và kỹ thuật; tổ chức thực hiện ĐTM; phương pháp ĐTM.</p>
+<p><b>CHƯƠNG 1. THÔNG TIN VỀ DỰ ÁN ĐẦU TƯ:</b> Tên dự án, chủ dự án, vị trí địa lý, hiện trạng sử dụng đất/mặt nước, yếu tố nhạy cảm môi trường (đã bỏ tiêu chí đất lúa 02 vụ theo Luật 146/2025/QH15); quy mô, công suất, công nghệ, nguyên nhiên vật liệu, tiến độ, tổng mức đầu tư.</p>
+<p><b>CHƯƠNG 2. ĐIỀU KIỆN TỰ NHIÊN, KINH TẾ - XÃ HỘI VÀ HIỆN TRẠNG MÔI TRƯỜNG:</b> Điều kiện địa lý, khí hậu, thủy văn; hiện trạng chất lượng nước mặt, nước dưới đất, không khí, đất, đa dạng sinh học tại khu vực thực hiện dự án.</p>
+<p><b>CHƯƠNG 3. ĐÁNH GIÁ, DỰ BÁO TÁC ĐỘNG MÔI TRƯỜNG VÀ ĐỀ XUẤT CÁC BIỆN PHÁP, CÔNG TRÌNH BẢO VỆ MÔI TRƯỜNG:</b></p>
+<ul>
+  <li>Giai đoạn thi công xây dựng và giai đoạn vận hành (nước thải, bụi khí thải, chất thải rắn, CTNH, tiếng ồn, độ rung, tác động phi chất thải);</li>
+  <li>Công trình, biện pháp xử lý chất thải, phòng ngừa và ứng phó sự cố môi trường;</li>
+  <li>Phương án cải tạo, phục hồi môi trường (nếu là khai thác khoáng sản) / bồi hoàn đa dạng sinh học (nếu có).</li>
+</ul>
+<p><b>CHƯƠNG 4. CHƯƠNG TRÌNH QUẢN LÝ VÀ GIÁM SÁT MÔI TRƯỜNG:</b> Kế hoạch quản lý môi trường; chương trình quan trắc môi trường trong giai đoạn thi công và vận hành.</p>
+<p><b>CHƯƠNG 5. KẾT QUẢ THAM VẤN:</b> Tham vấn cộng đồng dân cư, cá nhân chịu tác động trực tiếp (Mẫu 04a) và cơ quan, tổ chức liên quan (bao gồm cơ quan thủy lợi nếu xả thải vào công trình thủy lợi theo Điều 16 TT 02/2022 sửa đổi 2026).</p>
+<p><b>KẾT LUẬN, KIẾN NGHỊ VÀ CAM KẾT.</b></p>
+<table class="sign-table">
+  <tr>
+    <td style="font-size:11pt;">
+      <b>Nơi nhận:</b><br/>
+      - Như trên;<br/>
+      - Lưu: VT, HS.
+    </td>
+    <td style="text-align:center;">
+      <b>ĐẠI DIỆN HỢP PHÁP CỦA CHỦ DỰ ÁN / CƠ SỞ</b><br/>
+      <i>(Ký, ghi rõ họ tên, chức vụ và đóng dấu)</i><br/><br/><br/><br/>
+      ....................................................
+    </td>
+  </tr>
+</table>
+<hr style="margin-top:24pt; border:0; border-top:1px dashed #94a3b8;"/>
+<p style="font-size:9.5pt; color:#475569; text-align:center;">
+  Biểu mẫu tham khảo cung cấp bởi Trợ lý ảo TTHC Môi trường – Trung tâm Kỹ thuật TN&amp;MT tỉnh Tuyên Quang (Cập nhật 2026).
+</p>
+</body>
+</html>

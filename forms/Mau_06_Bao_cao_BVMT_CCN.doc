@@ -1,0 +1,68 @@
+﻿<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="utf-8">
+<style>
+  @page { size: A4; margin: 2cm 2cm 2cm 2.5cm; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 13pt; line-height: 1.5; color: #111; }
+  .quoc-hieu { width: 100%; border-collapse: collapse; margin-bottom: 14pt; }
+  .quoc-hieu td { vertical-align: top; text-align: center; padding: 2pt; }
+  .ten-doc { text-align: center; font-weight: bold; font-size: 14pt; margin: 14pt 0 6pt; text-transform: uppercase; }
+  .kinh-gui { text-align: center; font-style: italic; margin-bottom: 14pt; }
+  .sample-tag { font-size: 10.5pt; color: #334155; font-style: italic; text-align: right; margin-bottom: 6pt; }
+  .sign-table { width: 100%; margin-top: 22pt; border-collapse: collapse; }
+  .sign-table td { width: 50%; vertical-align: top; }
+  ul { margin-top: 4pt; margin-bottom: 8pt; }
+  li { margin-bottom: 4pt; }
+</style>
+</head>
+<body><div class="sample-tag">Mẫu số 06 - Phụ lục VI (Điểm c khoản 1 Điều 66 TT 02/2022 & Khoản 3 Mục III Phần A Phụ lục IX NQ 66.19/2026)</div>
+<table class="quoc-hieu">
+  <tr>
+    <td style="width:45%;">
+      <b>TÊN TỔ CHỨC / CHỦ DỰ ÁN</b><br/>
+      Số: ...../.....<br/>
+      <hr style="width:90px; border:0; border-top:1px solid #111; margin:4pt auto;"/>
+    </td>
+    <td style="width:55%;">
+      <b>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</b><br/>
+      <b>Độc lập - Tự do - Hạnh phúc</b><br/>
+      <hr style="width:150px; border:0; border-top:1px solid #111; margin:4pt auto;"/>
+      <i>Tuyên Quang, ngày ..... tháng ..... năm 2026</i>
+    </td>
+  </tr>
+</table>
+<div class="ten-doc">BÁO CÁO CÔNG TÁC BẢO VỆ MÔI TRƯỜNG ĐỊNH KỲ CỦA CHỦ ĐẦU TƯ HẠ TẦNG CỤM CÔNG NGHIỆP</div>
+<div class="kinh-gui">Kính gửi: Sở Nông nghiệp và Môi trường tỉnh Tuyên Quang; UBND cấp có thẩm quyền (Nộp trước ngày 20/01 năm tiếp theo)</div>
+<p><b>1. Thông tin chung về Cụm công nghiệp (CCN):</b> Tên CCN, chủ đầu tư hạ tầng, địa điểm, tổng diện tích, số lượng cơ sở đang hoạt động / tỷ lệ lấp đầy, Giấy phép môi trường số ......</p>
+<p><b>2. Tình hình đầu tư, vận hành hạ tầng bảo vệ môi trường (Điều 52 Luật BVMT & Điều 48 NĐ 08/2022):</b></p>
+<ul>
+  <li>Hệ thống thu gom, thoát nước mưa (tách riêng với nước thải);</li>
+  <li>Hệ thống thu gom, thoát nước thải và Trạm xử lý nước thải tập trung (công suất thiết kế / thực tế, công nghệ, kết quả vận hành);</li>
+  <li>Hệ thống quan trắc nước thải tự động, liên tục (tình trạng truyền số liệu về Sở NN&amp;MT Tuyên Quang);</li>
+  <li>Công trình phòng ngừa, ứng phó sự cố nước thải (hồ sự cố dung tích ...... m³); diện tích cây xanh đạt ......%.</li>
+</ul>
+<p><b>3. Nội dung tích hợp bổ sung ngành, nghề thu hút đầu tư trong CCN (nếu có):</b> Thực hiện theo khoản 3 Mục III Phần A Phụ lục IX Nghị quyết 66.19/2026/NQ-CP (chủ đầu tư hạ tầng tự xem xét, quyết định, chịu trách nhiệm trước pháp luật và tích hợp báo cáo tại mục này).</p>
+<p><b>4. Tổng hợp tình hình phát sinh, xử lý chất thải của toàn CCN và danh sách các cơ sở thứ cấp đấu nối nước thải.</b></p>
+<p><b>5. Kiến nghị và cam kết thực hiện pháp luật bảo vệ môi trường.</b></p>
+<table class="sign-table">
+  <tr>
+    <td style="font-size:11pt;">
+      <b>Nơi nhận:</b><br/>
+      - Như trên;<br/>
+      - Lưu: VT, HS.
+    </td>
+    <td style="text-align:center;">
+      <b>ĐẠI DIỆN HỢP PHÁP CỦA CHỦ DỰ ÁN / CƠ SỞ</b><br/>
+      <i>(Ký, ghi rõ họ tên, chức vụ và đóng dấu)</i><br/><br/><br/><br/>
+      ....................................................
+    </td>
+  </tr>
+</table>
+<hr style="margin-top:24pt; border:0; border-top:1px dashed #94a3b8;"/>
+<p style="font-size:9.5pt; color:#475569; text-align:center;">
+  Biểu mẫu tham khảo cung cấp bởi Trợ lý ảo TTHC Môi trường – Trung tâm Kỹ thuật TN&amp;MT tỉnh Tuyên Quang (Cập nhật 2026).
+</p>
+</body>
+</html>

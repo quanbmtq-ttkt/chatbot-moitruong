@@ -1,0 +1,68 @@
+﻿<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="utf-8">
+<style>
+  @page { size: A4; margin: 2cm 2cm 2cm 2.5cm; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 13pt; line-height: 1.5; color: #111; }
+  .quoc-hieu { width: 100%; border-collapse: collapse; margin-bottom: 14pt; }
+  .quoc-hieu td { vertical-align: top; text-align: center; padding: 2pt; }
+  .ten-doc { text-align: center; font-weight: bold; font-size: 14pt; margin: 14pt 0 6pt; text-transform: uppercase; }
+  .kinh-gui { text-align: center; font-style: italic; margin-bottom: 14pt; }
+  .sample-tag { font-size: 10.5pt; color: #334155; font-style: italic; text-align: right; margin-bottom: 6pt; }
+  .sign-table { width: 100%; margin-top: 22pt; border-collapse: collapse; }
+  .sign-table td { width: 50%; vertical-align: top; }
+  ul { margin-top: 4pt; margin-bottom: 8pt; }
+  li { margin-bottom: 4pt; }
+</style>
+</head>
+<body><div class="sample-tag">Mẫu số 22d - Phụ lục II (Khoản 5 Điều 19 & Khoản 3 Điều 18a TT 02/2022 sửa đổi 2026)</div>
+<table class="quoc-hieu">
+  <tr>
+    <td style="width:45%;">
+      <b>TÊN TỔ CHỨC / CHỦ DỰ ÁN</b><br/>
+      Số: ...../.....<br/>
+      <hr style="width:90px; border:0; border-top:1px solid #111; margin:4pt auto;"/>
+    </td>
+    <td style="width:55%;">
+      <b>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</b><br/>
+      <b>Độc lập - Tự do - Hạnh phúc</b><br/>
+      <hr style="width:150px; border:0; border-top:1px solid #111; margin:4pt auto;"/>
+      <i>Tuyên Quang, ngày ..... tháng ..... năm 2026</i>
+    </td>
+  </tr>
+</table>
+<div class="ten-doc">BÁO CÁO ĐỀ XUẤT CẤP GIẤY PHÉP MÔI TRƯỜNG (CƠ SỞ ĐANG HOẠT ĐỘNG / CỤM CÔNG NGHIỆP)</div>
+<div class="kinh-gui">Kính gửi: Cơ quan cấp phép: Chủ tịch UBND tỉnh Tuyên Quang / Bộ Nông nghiệp và Môi trường</div>
+<p><b>Áp dụng cho:</b> Cơ sở đang hoạt động, khu sản xuất, kinh doanh, dịch vụ tập trung, Cụm công nghiệp đang hoạt động (hoặc dự án đầu tư mở rộng / phân kỳ đầu tư đang hoạt động).</p>
+<p><b>CHƯƠNG I. THÔNG TIN CHUNG VỀ CƠ SỞ / CỤM CÔNG NGHIỆP:</b> Hồ sơ pháp lý môi trường đã có (ĐTM, GPMT thành phần, Đề án BVMT...), quy mô, công suất, công nghệ, nguồn nước, nguồn tiếp nhận.</p>
+<p><b>CHƯƠNG II. SỰ PHÙ HỢP VỚI QUY HOẠCH, PHÂN VÙNG MÔI TRƯỜNG, KHẢ NĂNG CHỊU TẢI.</b></p>
+<p><b>CHƯƠNG III. HIỆN TRẠNG CÁC NGUỒN THẢI VÀ CÔNG TRÌNH BẢO VỆ MÔI TRƯỜNG ĐÃ HOÀN THÀNH:</b></p>
+<ul>
+  <li>Nước thải, khí thải, tiếng ồn, độ rung, CTR sinh hoạt, CTR công nghiệp thông thường, CTNH (lưu ý đối với CCN: hệ thống thoát nước mưa riêng biệt, HTXLNT tập trung, hồ sự cố, quan trắc tự động liên tục theo Điều 52 Luật BVMT & Điều 48 NĐ 08/2022);</li>
+  <li>Kết quả quan trắc môi trường định kỳ 02 năm liền kề (nhóm I/II) hoặc 01 năm liền kề (nhóm III), hoặc kết quả quan trắc chất thải bổ sung theo Điều 20 TT 02/2022 sửa đổi 2026;</li>
+  <li>Kết quả thanh tra, kiểm tra về môi trường gần nhất (nếu có).</li>
+</ul>
+<p><b>CHƯƠNG IV. NỘI DUNG ĐỀ NGHỊ CẤP GIẤY PHÉP MÔI TRƯỜNG & CHƯƠNG TRÌNH QUAN TRẮC, VẬN HÀNH THỬ NGHIỆM (nếu có công trình mới/cải tạo).</b></p>
+<p><b>CHƯƠNG V. CAM KẾT CỦA CHỦ CƠ SỞ / CHỦ ĐẦU TƯ HẠ TẦNG CCN.</b></p>
+<table class="sign-table">
+  <tr>
+    <td style="font-size:11pt;">
+      <b>Nơi nhận:</b><br/>
+      - Như trên;<br/>
+      - Lưu: VT, HS.
+    </td>
+    <td style="text-align:center;">
+      <b>ĐẠI DIỆN HỢP PHÁP CỦA CHỦ DỰ ÁN / CƠ SỞ</b><br/>
+      <i>(Ký, ghi rõ họ tên, chức vụ và đóng dấu)</i><br/><br/><br/><br/>
+      ....................................................
+    </td>
+  </tr>
+</table>
+<hr style="margin-top:24pt; border:0; border-top:1px dashed #94a3b8;"/>
+<p style="font-size:9.5pt; color:#475569; text-align:center;">
+  Biểu mẫu tham khảo cung cấp bởi Trợ lý ảo TTHC Môi trường – Trung tâm Kỹ thuật TN&amp;MT tỉnh Tuyên Quang (Cập nhật 2026).
+</p>
+</body>
+</html>

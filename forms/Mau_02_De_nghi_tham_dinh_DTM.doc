@@ -1,0 +1,67 @@
+﻿<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="utf-8">
+<style>
+  @page { size: A4; margin: 2cm 2cm 2cm 2.5cm; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 13pt; line-height: 1.5; color: #111; }
+  .quoc-hieu { width: 100%; border-collapse: collapse; margin-bottom: 14pt; }
+  .quoc-hieu td { vertical-align: top; text-align: center; padding: 2pt; }
+  .ten-doc { text-align: center; font-weight: bold; font-size: 14pt; margin: 14pt 0 6pt; text-transform: uppercase; }
+  .kinh-gui { text-align: center; font-style: italic; margin-bottom: 14pt; }
+  .sample-tag { font-size: 10.5pt; color: #334155; font-style: italic; text-align: right; margin-bottom: 6pt; }
+  .sign-table { width: 100%; margin-top: 22pt; border-collapse: collapse; }
+  .sign-table td { width: 50%; vertical-align: top; }
+  ul { margin-top: 4pt; margin-bottom: 8pt; }
+  li { margin-bottom: 4pt; }
+</style>
+</head>
+<body><div class="sample-tag">Mẫu số 02 - Phụ lục II (TT 02/2022/TT-BTNMT sửa đổi 2026)</div>
+<table class="quoc-hieu">
+  <tr>
+    <td style="width:45%;">
+      <b>TÊN TỔ CHỨC / CHỦ DỰ ÁN</b><br/>
+      Số: ...../.....<br/>
+      <hr style="width:90px; border:0; border-top:1px solid #111; margin:4pt auto;"/>
+    </td>
+    <td style="width:55%;">
+      <b>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</b><br/>
+      <b>Độc lập - Tự do - Hạnh phúc</b><br/>
+      <hr style="width:150px; border:0; border-top:1px solid #111; margin:4pt auto;"/>
+      <i>Tuyên Quang, ngày ..... tháng ..... năm 2026</i>
+    </td>
+  </tr>
+</table>
+<div class="ten-doc">VĂN BẢN ĐỀ NGHỊ THẨM ĐỊNH BÁO CÁO ĐÁNH GIÁ TÁC ĐỘNG MÔI TRƯỜNG</div>
+<div class="kinh-gui">Kính gửi: Ủy ban nhân dân tỉnh Tuyên Quang (hoặc Sở Nông nghiệp và Môi trường tỉnh Tuyên Quang / Bộ Nông nghiệp và Môi trường)</div>
+<p>1. Chúng tôi là: ........................................................................ (Tên chủ dự án đầu tư), chủ dự án đầu tư: ........................................................................ thực hiện tại: ........................................................................ tỉnh Tuyên Quang.</p>
+<p>2. Địa chỉ liên hệ: ........................................................................; Điện thoại: ..........................; Email: ..........................</p>
+<p>3. Người đại diện theo pháp luật: ..................................................; Chức vụ: ..........................</p>
+<p>4. Căn cứ Luật Bảo vệ môi trường số 72/2020/QH14 (sửa đổi bởi Luật 146/2025/QH15), Nghị định số 08/2022/NĐ-CP (sửa đổi bởi Nghị định 05/2025/NĐ-CP, 48/2026/NĐ-CP), Thông tư số 02/2022/TT-BTNMT (sửa đổi bởi TT 09/2026/TT-BNNMT) và Nghị quyết số 66.19/2026/NQ-CP, chúng tôi kính đề nghị Quý cơ quan tổ chức thẩm định Báo cáo đánh giá tác động môi trường của dự án đầu tư nêu trên.</p>
+<p>5. Hồ sơ gửi kèm theo văn bản này gồm (theo khoản 7 Điều 13a Thông tư 02/2022 sửa đổi 2026 và khoản 4 Mục I Phần B Phụ lục IX NQ 66.19/2026):</p>
+<ul>
+  <li>01 (một) bản Báo cáo đánh giá tác động môi trường của dự án đầu tư theo Mẫu số 04 Phụ lục II;</li>
+  <li>(Lưu ý: Không phải nộp kèm dự thảo bản vẽ thiết kế cơ sở/thi công các công trình xử lý chất thải theo NQ 66.19/2026/NQ-CP).</li>
+</ul>
+<p>6. Chúng tôi cam kết chịu trách nhiệm trước pháp luật về tính trung thực, chính xác của các thông tin, số liệu nêu trong hồ sơ và báo cáo đánh giá tác động môi trường./.</p>
+<table class="sign-table">
+  <tr>
+    <td style="font-size:11pt;">
+      <b>Nơi nhận:</b><br/>
+      - Như trên;<br/>
+      - Lưu: VT, HS.
+    </td>
+    <td style="text-align:center;">
+      <b>ĐẠI DIỆN HỢP PHÁP CỦA CHỦ DỰ ÁN / CƠ SỞ</b><br/>
+      <i>(Ký, ghi rõ họ tên, chức vụ và đóng dấu)</i><br/><br/><br/><br/>
+      ....................................................
+    </td>
+  </tr>
+</table>
+<hr style="margin-top:24pt; border:0; border-top:1px dashed #94a3b8;"/>
+<p style="font-size:9.5pt; color:#475569; text-align:center;">
+  Biểu mẫu tham khảo cung cấp bởi Trợ lý ảo TTHC Môi trường – Trung tâm Kỹ thuật TN&amp;MT tỉnh Tuyên Quang (Cập nhật 2026).
+</p>
+</body>
+</html>

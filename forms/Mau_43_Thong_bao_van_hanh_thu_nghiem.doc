@@ -1,0 +1,67 @@
+﻿<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="utf-8">
+<style>
+  @page { size: A4; margin: 2cm 2cm 2cm 2.5cm; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 13pt; line-height: 1.5; color: #111; }
+  .quoc-hieu { width: 100%; border-collapse: collapse; margin-bottom: 14pt; }
+  .quoc-hieu td { vertical-align: top; text-align: center; padding: 2pt; }
+  .ten-doc { text-align: center; font-weight: bold; font-size: 14pt; margin: 14pt 0 6pt; text-transform: uppercase; }
+  .kinh-gui { text-align: center; font-style: italic; margin-bottom: 14pt; }
+  .sample-tag { font-size: 10.5pt; color: #334155; font-style: italic; text-align: right; margin-bottom: 6pt; }
+  .sign-table { width: 100%; margin-top: 22pt; border-collapse: collapse; }
+  .sign-table td { width: 50%; vertical-align: top; }
+  ul { margin-top: 4pt; margin-bottom: 8pt; }
+  li { margin-bottom: 4pt; }
+</style>
+</head>
+<body><div class="sample-tag">Mẫu số 43 - Phụ lục II (Khoản 20 Điều 19 TT 02/2022/TT-BTNMT sửa đổi 2026)</div>
+<table class="quoc-hieu">
+  <tr>
+    <td style="width:45%;">
+      <b>TÊN TỔ CHỨC / CHỦ DỰ ÁN</b><br/>
+      Số: ...../.....<br/>
+      <hr style="width:90px; border:0; border-top:1px solid #111; margin:4pt auto;"/>
+    </td>
+    <td style="width:55%;">
+      <b>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</b><br/>
+      <b>Độc lập - Tự do - Hạnh phúc</b><br/>
+      <hr style="width:150px; border:0; border-top:1px solid #111; margin:4pt auto;"/>
+      <i>Tuyên Quang, ngày ..... tháng ..... năm 2026</i>
+    </td>
+  </tr>
+</table>
+<div class="ten-doc">THÔNG BÁO KẾ HOẠCH VẬN HÀNH THỬ NGHIỆM CÔNG TRÌNH XỬ LÝ CHẤT THẢI</div>
+<div class="kinh-gui">Kính gửi: Ủy ban nhân dân tỉnh Tuyên Quang (Sở Nông nghiệp và Môi trường) hoặc Bộ Nông nghiệp và Môi trường</div>
+<p>1. Tên chủ dự án / cơ sở: ........................................................................</p>
+<p>2. Giấy phép môi trường số: .................. ngày ..../..../.... do ........................................ cấp.</p>
+<p>3. Danh mục công trình xử lý chất thải đưa vào vận hành thử nghiệm: (Hệ thống XLNT công suất ...... m³/ngày; Hệ thống xử lý khí thải công suất ...... m³/giờ...).</p>
+<p>4. Thời gian dự kiến vận hành thử nghiệm: Từ ngày ..../..../.... đến ngày ..../..../.... (thực hiện từ 03 đến 06 tháng theo Điều 31 NĐ 08/2022).</p>
+<p>5. Kế hoạch quan trắc chất thải trong quá trình vận hành thử nghiệm (theo Điều 21 Thông tư 02/2022 sửa đổi 2026):</p>
+<ul>
+  <li>Giai đoạn điều chỉnh hiệu quả (ít nhất 75 ngày đối với đối tượng Cột 3 Phụ lục II): tần suất tối thiểu 15 ngày/lần (mẫu tổ hợp);</li>
+  <li>Giai đoạn vận hành ổn định: ít nhất 07 ngày liên tiếp (mẫu đơn hằng ngày) đối với đối tượng Cột 3 Phụ lục II, hoặc ít nhất 03 mẫu đơn trong 03 ngày liên tiếp đối với đối tượng khác; hệ thống XLNT &lt; 10 m³/ngày quan trắc ít nhất 01 mẫu đơn đầu ra.</li>
+</ul>
+<p>6. Đơn vị phối hợp quan trắc môi trường (đã công bố năng lực theo Mục I Phần A Phụ lục IX NQ 66.19/2026): ........................................</p>
+<table class="sign-table">
+  <tr>
+    <td style="font-size:11pt;">
+      <b>Nơi nhận:</b><br/>
+      - Như trên;<br/>
+      - Lưu: VT, HS.
+    </td>
+    <td style="text-align:center;">
+      <b>ĐẠI DIỆN HỢP PHÁP CỦA CHỦ DỰ ÁN / CƠ SỞ</b><br/>
+      <i>(Ký, ghi rõ họ tên, chức vụ và đóng dấu)</i><br/><br/><br/><br/>
+      ....................................................
+    </td>
+  </tr>
+</table>
+<hr style="margin-top:24pt; border:0; border-top:1px dashed #94a3b8;"/>
+<p style="font-size:9.5pt; color:#475569; text-align:center;">
+  Biểu mẫu tham khảo cung cấp bởi Trợ lý ảo TTHC Môi trường – Trung tâm Kỹ thuật TN&amp;MT tỉnh Tuyên Quang (Cập nhật 2026).
+</p>
+</body>
+</html>
