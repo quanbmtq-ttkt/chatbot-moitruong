@@ -1,11 +1,18 @@
 (function () {
+  // DÁN ĐƯỜNG DẪN WEB APP TỪ GOOGLE APPS SCRIPT VÀO DÒNG DƯỚI ĐÂY:
+  const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbynXqCMS9uVaTDGP1yFs4pR-Fr7DO9B7HK_GJKiLVkJjVw2X4FlX8RrEKKZM9o1GGhmFQ/exec";
+
   const chatMessages = document.getElementById("chatMessages");
   const chatForm = document.getElementById("chatForm");
   const userInput = document.getElementById("userInput");
+  const sendBtn = document.getElementById("sendBtn");
   const sidebar = document.getElementById("sidebar");
   const modalBackdrop = document.getElementById("modalBackdrop");
   const modalTitle = document.getElementById("modalTitle");
   const modalBody = document.getElementById("modalBody");
+
+  let chatHistory = [];
+  let isSending = false;
 
   function nowTime() {
     const d = new Date();
@@ -13,11 +20,37 @@
   }
 
   function escapeHtml(str) {
-    return str
+    return (str || "")
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
+  }
+
+  function formatAiText(raw) {
+    let html = escapeHtml(raw);
+    html = html.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    html = html.replace(/(^|\n)[*-]\s+(.+)/g, "$1• $2");
+    html = html.replace(/\n/g, "<br/>");
+    return `<div style="line-height:1.6;">${html}</div>`;
+  }
+
+  function detectFormsFromText(text) {
+    if (!window.ENV_KNOWLEDGE || !window.ENV_KNOWLEDGE.formsCatalog) return [];
+    const cat = window.ENV_KNOWLEDGE.formsCatalog;
+    const t = (text || "").toLowerCase();
+    const rules = [
+      { key: "mau02", re: /mẫu\s*(?:số\s*)?0?2\b/i },
+      { key: "mau04", re: /mẫu\s*(?:số\s*)?0?4\b/i },
+      { key: "mau22a", re: /mẫu\s*(?:số\s*)?22a\b/i },
+      { key: "mau22b", re: /mẫu\s*(?:số\s*)?22b\b/i },
+      { key: "mau22c", re: /mẫu\s*(?:số\s*)?22c\b/i },
+      { key: "mau22d", re: /mẫu\s*(?:số\s*)?22d\b/i },
+      { key: "mau43", re: /mẫu\s*(?:số\s*)?43\b/i },
+      { key: "mau47", re: /mẫu\s*(?:số\s*)?47\b/i },
+      { key: "mau06", re: /mẫu\s*(?:số\s*)?0?6\b/i }
+    ];
+    return rules.filter(r => r.re.test(t)).map(r => cat[r.key]).filter(Boolean);
   }
 
   function scrollToBottom() {
@@ -36,6 +69,21 @@
     `;
     chatMessages.appendChild(row);
     scrollToBottom();
+  }
+
+  function appendLoadingMessage() {
+    const row = document.createElement("div");
+    row.className = "msg-row bot";
+    row.id = "aiLoadingRow";
+    row.innerHTML = `
+      <div class="msg-avatar" title="Trợ lý ảo TN&MT">AI</div>
+      <div class="msg-bubble">
+        <div class="bot-content"><em>Đang tra cứu kho văn bản pháp luật môi trường (2026)...</em></div>
+      </div>
+    `;
+    chatMessages.appendChild(row);
+    scrollToBottom();
+    return row;
   }
 
   function renderFormsHtml(forms) {
@@ -72,7 +120,17 @@
     `;
   }
 
-  function appendBotMessage(result) {
+  function sendFeedback(query, rating, wrapEl) {
+    wrapEl.innerHTML = `<span style="font-size:12px;color:#15803d;">✔ Cảm ơn bạn đã đánh giá!</span>`;
+    if (!WEB_APP_URL || WEB_APP_URL.includes("DAN_LINK")) return;
+    fetch(WEB_APP_URL, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify({ action: "feedback", query, rating })
+    }).catch(() => {});
+  }
+
+  function appendBotMessage(result, userQueryForFeedback) {
     const row = document.createElement("div");
     row.className = "msg-row bot";
     row.innerHTML = `
@@ -89,48 +147,108 @@
         </div>
       </div>
     `;
+
+    if (userQueryForFeedback) {
+      const fbWrap = document.createElement("div");
+      fbWrap.style.cssText = "margin-top:10px;padding-top:8px;border-top:1px dashed #e2e8f0;display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:#64748b;";
+      fbWrap.innerHTML = `
+        <span>Câu trả lời này có hữu ích không?</span>
+        <button type="button" data-rate="Hữu ích" style="padding:3px 10px;border:1px solid #cbd5e1;border-radius:12px;background:#fff;cursor:pointer;font-size:12px;">👍 Hữu ích</button>
+        <button type="button" data-rate="Chưa hữu ích" style="padding:3px 10px;border:1px solid #cbd5e1;border-radius:12px;background:#fff;cursor:pointer;font-size:12px;">👎 Chưa hữu ích</button>
+      `;
+      fbWrap.querySelectorAll("button").forEach(btn => {
+        btn.addEventListener("click", () => sendFeedback(userQueryForFeedback, btn.getAttribute("data-rate"), fbWrap));
+      });
+      row.querySelector(".bot-content").appendChild(fbWrap);
+    }
+
     chatMessages.appendChild(row);
     scrollToBottom();
   }
 
   function renderWelcome() {
     chatMessages.innerHTML = "";
+    chatHistory = [];
     appendBotMessage({
-      intentLabel: "Xin chào • Trợ lý ảo TTHC Môi trường Tuyên Quang",
+      intentLabel: "Xin chào • Trợ lý ảo AI TTHC Môi trường Tuyên Quang",
       isWarning: false,
       html: `
-        <p>Kính chào Quý doanh nghiệp và công dân! Tôi là <b>Trợ lý ảo tư vấn thủ tục hành chính môi trường</b> của <b>Trung tâm Kỹ thuật Tài nguyên và Môi trường – Sở Nông nghiệp và Môi trường tỉnh Tuyên Quang</b>.</p>
-        <p>Tôi hỗ trợ tra cứu nhanh, trích dẫn đúng <b>Điều/Khoản cập nhật đến năm 2026</b> (Luật BVMT 72/2020 hợp nhất Luật 146/2025, NĐ 08/2022 sửa đổi bởi NĐ 05/2025 &amp; NĐ 48/2026, TT 02/2022 sửa đổi bởi TT 09/2026 &amp; TT 22/2026, Nghị quyết 66.19/2026/NQ-CP) và cung cấp <b>biểu mẫu Word/PDF chuẩn</b> cho các nhóm thủ tục:</p>
+        <p>Kính chào Quý doanh nghiệp và công dân! Tôi là <b>Trợ lý ảo AI tư vấn thủ tục hành chính môi trường</b> (phiên bản chạy thử nghiệm) của <b>Trung tâm Kỹ thuật Tài nguyên và Môi trường – Sở Nông nghiệp và Môi trường tỉnh Tuyên Quang</b>.</p>
+        <p>Tôi tra cứu trực tiếp từ kho văn bản pháp luật môi trường cập nhật đến năm 2026 và hỗ trợ cung cấp biểu mẫu chuẩn cho các nhóm thủ tục:</p>
         <ul>
-          <li>Phân loại dự án <b>ĐTM / Giấy phép môi trường / Đăng ký môi trường</b> (hỗ trợ tính theo ha, m³/ngày, m³/giờ);</li>
-          <li><b>Trang trại chăn nuôi</b> (tự động quy đổi số con sang Đơn vị vật nuôi – ĐVN);</li>
-          <li><b>Thành phần hồ sơ Giấy phép môi trường</b> (cập nhật bỏ cấp đổi, bỏ cấp lại);</li>
+          <li>Phân loại dự án <b>ĐTM / Giấy phép môi trường / Đăng ký môi trường</b>;</li>
+          <li><b>Trang trại chăn nuôi</b> (quy đổi Đơn vị vật nuôi – ĐVN);</li>
+          <li><b>Thành phần hồ sơ, thời hạn cấp Giấy phép môi trường</b>;</li>
           <li><b>Hạ tầng Cụm công nghiệp</b> &amp; Báo cáo công tác BVMT định kỳ;</li>
           <li><b>Đăng ký môi trường</b> (phân cấp UBND cấp tỉnh / UBND cấp xã &amp; đối tượng miễn).</li>
         </ul>
         <p>Hãy chọn nhanh gợi ý bên dưới hoặc nhập câu hỏi của bạn!</p>
       `,
-      citations: [
-        "Tuân thủ quy tắc 5 KHÔNG (system_prompt.txt): Chỉ tra cứu từ 05 bộ văn bản chuẩn hóa trong thư mục data/; không bịa đặt Điều/Khoản; không báo giá qua khung chat."
-      ],
+      citations: [],
       forms: []
     });
   }
 
-  function handleSend(text) {
+  async function handleSend(text) {
     const clean = (text || "").trim();
-    if (!clean) return;
+    if (!clean || isSending) return;
+
+    isSending = true;
+    if (sendBtn) sendBtn.disabled = true;
     appendUserMessage(clean);
     userInput.value = "";
     userInput.style.height = "auto";
     sidebar.classList.remove("open");
 
-    const response = window.runChatbotPipeline(clean);
-    setTimeout(() => appendBotMessage(response), 140);
+    const loadingRow = appendLoadingMessage();
+
+    try {
+      if (!WEB_APP_URL || WEB_APP_URL.includes("DAN_LINK")) {
+        throw new Error("Chưa cấu hình đường dẫn Web App AI.");
+      }
+
+      const res = await fetch(WEB_APP_URL, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({ query: clean, history: chatHistory })
+      });
+
+      const data = await res.json();
+      loadingRow.remove();
+
+      if (!data || !data.ok) {
+        throw new Error((data && data.reply) || "Không nhận được phản hồi từ máy chủ AI.");
+      }
+
+      const aiText = data.reply;
+      chatHistory.push({ role: "user", text: clean });
+      chatHistory.push({ role: "model", text: aiText });
+      if (chatHistory.length > 10) chatHistory = chatHistory.slice(-10);
+
+      appendBotMessage({
+        intentLabel: "Trợ lý ảo AI • Tra cứu kho văn bản 2026",
+        isWarning: false,
+        html: formatAiText(aiText),
+        citations: [],
+        forms: detectFormsFromText(aiText)
+      }, clean);
+    } catch (err) {
+      loadingRow.remove();
+      appendBotMessage({
+        intentLabel: "Thông báo kết nối AI",
+        isWarning: true,
+        html: `<p>Hiện chưa thể kết nối tới máy chủ AI (${escapeHtml(err.message)}). Vui lòng thử gửi lại câu hỏi sau ít giây.</p>`,
+        citations: [],
+        forms: []
+      });
+    } finally {
+      isSending = false;
+      if (sendBtn) sendBtn.disabled = false;
+    }
   }
 
   async function openDataDoc(fileName) {
-    modalTitle.textContent = `Tài liệu chuẩn hóa: data/${fileName}`;
+    modalTitle.textContent = `Tài liệu trích yếu: ${fileName}`;
     modalBody.innerHTML = "<p>Đang tải nội dung văn bản...</p>";
     modalBackdrop.hidden = false;
 
@@ -140,12 +258,12 @@
       const text = await res.text();
       const previewLimit = 35000;
       const truncated = text.length > previewLimit
-        ? text.slice(0, previewLimit) + "\n\n... [Đã hiển thị 35.000 ký tự đầu tiên. Mở file trực tiếp trong thư mục data/ để xem toàn văn.]"
+        ? text.slice(0, previewLimit) + "\n\n... [Đã hiển thị 35.000 ký tự đầu tiên.]"
         : text;
-      modalBody.innerHTML = `<p>Nguồn: <code>data/${escapeHtml(fileName)}</code> (${text.length.toLocaleString("vi-VN")} ký tự)</p><pre class="doc-pre">${escapeHtml(truncated)}</pre>`;
+      modalBody.innerHTML = `<pre class="doc-pre">${escapeHtml(truncated)}</pre>`;
     } catch (_) {
-      const fallback = window.ENV_KNOWLEDGE.dataSummaries[fileName] || "Mở trực tiếp file trong thư mục data/ hoặc chạy qua máy chủ cục bộ để xem toàn văn.";
-      modalBody.innerHTML = `<p><b>Tóm tắt chuẩn hóa từ <code>data/${escapeHtml(fileName)}</code></b> (chế độ xem nhanh offline):</p><pre class="doc-pre">${escapeHtml(fallback)}</pre>`;
+      const fallback = (window.ENV_KNOWLEDGE && window.ENV_KNOWLEDGE.dataSummaries[fileName]) || "Không tải được nội dung tài liệu.";
+      modalBody.innerHTML = `<pre class="doc-pre">${escapeHtml(fallback)}</pre>`;
     }
   }
 
@@ -159,7 +277,6 @@
     modalBackdrop.hidden = false;
   }
 
-  // Events
   chatForm.addEventListener("submit", (e) => {
     e.preventDefault();
     handleSend(userInput.value);
