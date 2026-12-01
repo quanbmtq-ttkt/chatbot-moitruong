@@ -27,13 +27,15 @@
       .replace(/"/g, "&quot;");
   }
 
- function formatAiText(raw) {
+function formatAiText(raw) {
     const lines = (raw || "").split("\n");
     const out = [];
     for (const line of lines) {
       const trimmed = line.trim();
       if (/^[-*_]{3,}$/.test(trimmed)) continue;
       if (/^\|[\s:-]+\|$/.test(trimmed)) continue;
+      if (/^(TRUNG TÂM KỸ THUẬT|SỞ NÔNG NGHIỆP|\*?V\/v:)/i.test(trimmed)) continue;
+
       let escaped = escapeHtml(line);
       if (/^#{1,4}\s+/.test(trimmed)) {
         escaped = escaped.replace(/^#{1,4}\s+(.+)$/, '<div style="font-weight:700;color:#0f4c81;margin:8px 0 4px;">$1</div>');
@@ -55,7 +57,6 @@
     }
     return `<div style="line-height:1.6;">${out.join("")}</div>`;
   }
-
   function detectFormsFromText(text) {
     if (!window.ENV_KNOWLEDGE || !window.ENV_KNOWLEDGE.formsCatalog) return [];
     const cat = window.ENV_KNOWLEDGE.formsCatalog;
