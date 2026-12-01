@@ -820,3 +820,26 @@ body {
     align-items: flex-start;
   }
 }
+@media (max-width: 640px) {
+  .oa-header {
+    padding: 8px 10px;
+    gap: 6px;
+  }
+  .oa-title {
+    font-size: 13px;
+    line-height: 1.3;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .oa-subtitle {
+    display: none;
+  }
+  .oa-action-btn span {
+    display: none;
+  }
+  .oa-action-btn {
+    padding: 6px 8px;
+  }
+}
