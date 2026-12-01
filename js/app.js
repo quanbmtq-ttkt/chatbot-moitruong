@@ -27,12 +27,33 @@
       .replace(/"/g, "&quot;");
   }
 
-  function formatAiText(raw) {
-    let html = escapeHtml(raw);
-    html = html.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
-    html = html.replace(/(^|\n)[*-]\s+(.+)/g, "$1• $2");
-    html = html.replace(/\n/g, "<br/>");
-    return `<div style="line-height:1.6;">${html}</div>`;
+ function formatAiText(raw) {
+    const lines = (raw || "").split("\n");
+    const out = [];
+    for (const line of lines) {
+      const trimmed = line.trim();
+      if (/^[-*_]{3,}$/.test(trimmed)) continue;
+      if (/^\|[\s:-]+\|$/.test(trimmed)) continue;
+      let escaped = escapeHtml(line);
+      if (/^#{1,4}\s+/.test(trimmed)) {
+        escaped = escaped.replace(/^#{1,4}\s+(.+)$/, '<div style="font-weight:700;color:#0f4c81;margin:8px 0 4px;">$1</div>');
+        out.push(escaped);
+        continue;
+      }
+      if (/^&gt;\s*/.test(escaped)) {
+        escaped = escaped.replace(/^&gt;\s*(.+)$/, '<div style="border-left:3px solid #94a3b8;padding-left:8px;color:#475569;margin:4px 0;">$1</div>');
+        out.push(escaped);
+        continue;
+      }
+      if (/^\|.+\|$/.test(trimmed)) {
+        escaped = escaped.replace(/^\|\s*/, "• ").replace(/\s*\|$/, "").replace(/\s*\|\s*/g, " — ");
+      }
+      escaped = escaped.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+      escaped = escaped.replace(/\*([^*\n]+?)\*/g, "<em>$1</em>");
+      escaped = escaped.replace(/^\s*[*-]\s+/, "• ");
+      out.push(escaped + "<br/>");
+    }
+    return `<div style="line-height:1.6;">${out.join("")}</div>`;
   }
 
   function detectFormsFromText(text) {
