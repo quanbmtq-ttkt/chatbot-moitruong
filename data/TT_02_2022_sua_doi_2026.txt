@@ -4127,3 +4127,8 @@ Số: /VBHN-BNNMT
 55
 
 123 Cụm từ “Sở Tài nguyên và Môi trường” được thay thế bằng cụm từ “Sở Nông nghiệp và Môi trường” theo quy định tại khoản 4 Điều 26 Thông tư số 09/2026/TT-BNNMT ngày 29 tháng 01 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi
+Điều 22. Hồ sơ, trình tự thực hiện Đăng ký môi trường (tại UBND cấp tỉnh và UBND cấp xã)
+1. Thành phần hồ sơ Đăng ký môi trường gồm:
+- Văn bản đăng ký môi trường của chủ dự án đầu tư, cơ sở theo Mẫu số 47 Phụ lục II ban hành kèm theo Thông tư số 02/2022/TT-BTNMT.
+- Bản sao Quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường (nếu có) hoặc bản sao Báo cáo nghiên cứu khả thi đầu tư xây dựng hoặc tài liệu tương đương của dự án đầu tư.
+2. Hình thức nộp hồ sơ: Chủ dự án đầu tư, cơ sở gửi hồ sơ trực tiếp, qua đường bưu điện hoặc bản điện tử thông qua Cổng Dịch vụ công Quốc gia đến UBND cấp tỉnh (nếu nước thải từ 50 m³/ngày trở lên hoặc khí thải từ 20.000 m³/giờ trở lên) hoặc UBND cấp xã (nếu nước thải từ 05 đến dưới 50 m³/ngày hoặc khí thải dưới 20.000 m³/giờ).
